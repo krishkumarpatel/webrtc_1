@@ -1,0 +1,33 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "prod": "NODE_ENV=production node index.js",
+    "pm2:start": "pm2 start ecosystem.config.js",
+    "pm2:stop": "pm2 stop webrtc-backend",
+    "pm2:restart": "pm2 restart webrtc-backend",
+    "pm2:delete": "pm2 delete webrtc-backend",
+    "pm2:logs": "pm2 logs webrtc-backend",
+    "pm2:monit": "pm2 monit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "WebRTC signaling server",
+  "dependencies": {
+    "@clerk/clerk-sdk-node": "^5.1.6",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.18.2",
+    "express-rate-limit": "^8.2.1",
+    "ioredis": "^5.9.2",
+    "mongoose": "^9.1.6",
+    "socket.io": "^4.7.2",
+    "svix": "^1.84.1",
+    "zod": "^4.3.6"
+  }
+}
